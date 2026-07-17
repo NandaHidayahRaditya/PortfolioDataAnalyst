@@ -21,9 +21,6 @@ Proyek ini menghasilkan beberapa temuan strategis:
 *   **Performa Produk**: *Mountain Bikes* menjadi kategori penyumbang *net revenue* tertinggi, sementara *Electra* mendominasi dari sisi volume penjualan.
 *   **Efisiensi Operasional**: Tingkat keterlambatan pengiriman sebesar 28,6% menjadi *pain point* utama yang perlu dioptimasi.
 *   **Analisis Geografis**: Wilayah NY mencatat jumlah pembatalan transaksi tertinggi, mengindikasikan perlunya evaluasi logistik di wilayah tersebut.
-
-## 📊 Dashboard Preview
-*(Masukkan screenshot dashboard kamu di sini)*
-
+  
 ---
 *Terima kasih telah melihat proyek ini! Saya terbuka untuk diskusi, saran, atau kolaborasi lebih lanjut.*
